@@ -5331,18 +5331,20 @@
     {
       "event": "closed",
       "historical_events": 5,
+      "resolved_at": "2026-11-28T15:00:26-05:00",
       "sent_at": "2026-11-27T14:50:50-05:00",
       "site": "S41",
-      "status": "pending",
+      "status": "expired",
       "threshold": 7.6,
       "upstream": 7.6
     },
     {
       "event": "closed",
       "historical_events": 37,
+      "resolved_at": "2026-11-28T15:00:26-05:00",
       "sent_at": "2026-11-27T14:50:50-05:00",
       "site": "S40",
-      "status": "pending",
+      "status": "expired",
       "threshold": 7.9,
       "upstream": 8.0
     },
