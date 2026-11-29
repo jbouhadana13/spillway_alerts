@@ -5399,9 +5399,10 @@
     {
       "event": "closed",
       "historical_events": 37,
+      "resolved_at": "2026-11-29T04:30:20-05:00",
       "sent_at": "2026-11-28T04:20:48-05:00",
       "site": "S40",
-      "status": "pending",
+      "status": "expired",
       "threshold": 7.9,
       "upstream": 8.0
     },
