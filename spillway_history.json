@@ -3986,6 +3986,15 @@
       "site": "S40",
       "timestamp": "2026-11-30T01:20:45-05:00",
       "upstream": 8.3
+    },
+    {
+      "downstream": 1.0,
+      "event": "closed",
+      "flow": 0.0,
+      "name": "Port St. Lucie",
+      "site": "S49",
+      "timestamp": "2026-11-30T07:20:48-05:00",
+      "upstream": 17.5
     }
   ],
   "predictions": [
