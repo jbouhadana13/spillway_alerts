@@ -5497,9 +5497,10 @@
     {
       "event": "closed",
       "historical_events": 11,
+      "resolved_at": "2026-11-30T05:20:46-05:00",
       "sent_at": "2026-11-29T05:20:20-05:00",
       "site": "G56",
-      "status": "pending",
+      "status": "expired",
       "threshold": 7.2,
       "upstream": 7.3
     },
@@ -5531,6 +5532,15 @@
       "status": "pending",
       "threshold": 7.2,
       "upstream": 7.2
+    },
+    {
+      "event": "closed",
+      "historical_events": 38,
+      "sent_at": "2026-11-30T05:20:46-05:00",
+      "site": "S40",
+      "status": "pending",
+      "threshold": 7.9,
+      "upstream": 8.0
     }
   ]
 }
