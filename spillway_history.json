@@ -4067,6 +4067,15 @@
       "site": "S40",
       "timestamp": "2026-12-01T10:20:48-05:00",
       "upstream": 8.4
+    },
+    {
+      "downstream": 1.7,
+      "event": "opened",
+      "flow": 1224.0,
+      "name": "Pompano Beach",
+      "site": "S37A",
+      "timestamp": "2026-12-01T12:20:47-05:00",
+      "upstream": 3.5
     }
   ],
   "predictions": [
