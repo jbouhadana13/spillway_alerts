@@ -4031,6 +4031,15 @@
       "site": "S46",
       "timestamp": "2026-11-30T19:20:46-05:00",
       "upstream": 14.2
+    },
+    {
+      "downstream": 4.2,
+      "event": "opened",
+      "flow": 18.0,
+      "name": "Jupiter",
+      "site": "S46",
+      "timestamp": "2026-11-30T20:50:46-05:00",
+      "upstream": 14.9
     }
   ],
   "predictions": [
@@ -5629,9 +5638,11 @@
     {
       "event": "opened",
       "historical_events": 17,
+      "lead_minutes": 29.9,
+      "resolved_at": "2026-11-30T20:50:46-05:00",
       "sent_at": "2026-11-30T20:20:52-05:00",
       "site": "S46",
-      "status": "pending",
+      "status": "correct",
       "threshold": 14.7,
       "upstream": 14.7
     }
