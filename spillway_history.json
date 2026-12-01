@@ -4022,6 +4022,15 @@
       "site": "S40",
       "timestamp": "2026-11-30T14:50:45-05:00",
       "upstream": 8.3
+    },
+    {
+      "downstream": 4.3,
+      "event": "closed",
+      "flow": 0.0,
+      "name": "Jupiter",
+      "site": "S46",
+      "timestamp": "2026-11-30T19:20:46-05:00",
+      "upstream": 14.2
     }
   ],
   "predictions": [
