@@ -1,0 +1,25 @@
+name: One-time MacVicar Source Verification
+on:
+  push:
+    paths:
+      - '.github/workflows/macvicar-source-smoke-once.yml'
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile and test all source fallbacks (no notifications)
+        env:
+          NTFY_TOPIC: unused-smoke-test
+        run: |
+          python -m py_compile monitor.py
+          python -u - <<'PY'
+          import monitor
+          page = monitor.fetch_html()
+          readings = monitor.parse_readings(page)
+          print("Verified", len(readings), "spillways without sending alerts")
+          print("Sites:", ", ".join(sorted(readings)))
+          PY
