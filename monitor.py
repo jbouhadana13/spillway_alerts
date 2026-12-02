@@ -4,6 +4,7 @@ import json
 import html
 import urllib.request
 import urllib.error
+import time
 from datetime import datetime, timedelta
 from pathlib import Path
 from statistics import mean, median
@@ -39,13 +40,43 @@ SPILLWAYS = {
 }
 
 
+# Alternate MacVicar views publish the same structure readings.
+SOURCE_URLS = (
+    SOURCE_URL,
+    "https://www.macvicarconsulting.com/readings2/all.htm",
+    "https://www.macvicarconsulting.com/readings/",
+)
+
+
 def fetch_html():
-    req = urllib.request.Request(
-        SOURCE_URL,
-        headers={"User-Agent": "spillway-alert-monitor/1.0"}
+    errors = []
+    for url in SOURCE_URLS:
+        for attempt in range(2):
+            try:
+                req = urllib.request.Request(
+                    url,
+                    headers={"User-Agent": "spillway-alert-monitor/1.0"},
+                )
+                with urllib.request.urlopen(req, timeout=12) as resp:
+                    page = resp.read().decode("utf-8", errors="replace")
+                # Reject partial/non-table responses rather than silently
+                # dropping spillway readings or generating bogus transitions.
+                readings = parse_readings(page)
+                if len(readings) != len(SPILLWAYS):
+                    missing = sorted(set(SPILLWAYS) - set(readings))
+                    raise ValueError(f"incomplete MacVicar page; missing: {missing}")
+                if url != SOURCE_URL:
+                    print(f"Using alternate MacVicar source: {url}", flush=True)
+                return page
+            except (urllib.error.URLError, TimeoutError, OSError, ValueError) as exc:
+                errors.append(f"{url} attempt {attempt + 1}: {exc}")
+                print(f"MacVicar fetch failed: {errors[-1]}", flush=True)
+                if attempt == 0:
+                    time.sleep(1)
+    raise RuntimeError(
+        "All MacVicar sources failed; no alert state was changed. "
+        + "; ".join(errors)
     )
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return resp.read().decode("utf-8", errors="replace")
 
 
 def strip_tags(value):
