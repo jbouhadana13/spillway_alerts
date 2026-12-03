@@ -4130,6 +4130,15 @@
       "site": "S40",
       "timestamp": "2026-12-03T16:50:45-05:00",
       "upstream": 8.3
+    },
+    {
+      "downstream": 1.5,
+      "event": "closed",
+      "flow": 0.0,
+      "name": "Stuart Locks",
+      "site": "S80",
+      "timestamp": "2026-12-03T17:50:43-05:00",
+      "upstream": 13.6
     }
   ],
   "predictions": [
