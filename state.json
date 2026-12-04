@@ -49,10 +49,10 @@
     "open_warning_sent": false
   },
   "S80": {
-    "baseline": 0.0,
+    "baseline": 3356.0,
     "close_warning_sent": false,
-    "is_open": false,
-    "open_warning_sent": true
+    "is_open": true,
+    "open_warning_sent": false
   },
   "S97": {
     "baseline": 572.0,
