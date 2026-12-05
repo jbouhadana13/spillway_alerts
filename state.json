@@ -1,7 +1,7 @@
 {
   "G56": {
     "baseline": 278.0,
-    "close_warning_sent": false,
+    "close_warning_sent": true,
     "is_open": true,
     "open_warning_sent": false
   },
@@ -21,7 +21,7 @@
     "baseline": 0.0,
     "close_warning_sent": false,
     "is_open": false,
-    "open_warning_sent": true
+    "open_warning_sent": false
   },
   "S41": {
     "baseline": 224.0,
@@ -49,13 +49,13 @@
     "open_warning_sent": false
   },
   "S80": {
-    "baseline": 3924.0,
-    "close_warning_sent": true,
-    "is_open": true,
+    "baseline": 0.0,
+    "close_warning_sent": false,
+    "is_open": false,
     "open_warning_sent": false
   },
   "S97": {
-    "baseline": 572.0,
+    "baseline": 462.0,
     "close_warning_sent": false,
     "is_open": true,
     "open_warning_sent": false

@@ -4175,6 +4175,15 @@
       "site": "S40",
       "timestamp": "2026-12-04T12:20:43-05:00",
       "upstream": 7.9
+    },
+    {
+      "downstream": 1.5,
+      "event": "closed",
+      "flow": 0.0,
+      "name": "Stuart Locks",
+      "site": "S80",
+      "timestamp": "2026-12-05T13:20:31-05:00",
+      "upstream": 13.6
     }
   ],
   "predictions": [
@@ -5999,9 +6008,10 @@
     {
       "event": "closed",
       "historical_events": 11,
+      "resolved_at": "2026-12-05T13:20:31-05:00",
       "sent_at": "2026-12-04T02:50:43-05:00",
       "site": "G56",
-      "status": "pending",
+      "status": "expired",
       "threshold": 7.2,
       "upstream": 7.3
     },
@@ -6019,27 +6029,30 @@
     {
       "event": "closed",
       "historical_events": 19,
+      "resolved_at": "2026-12-05T13:20:31-05:00",
       "sent_at": "2026-12-04T06:50:44-05:00",
       "site": "S155",
-      "status": "pending",
+      "status": "expired",
       "threshold": 8.3,
       "upstream": 8.3
     },
     {
       "event": "closed",
       "historical_events": 6,
+      "resolved_at": "2026-12-05T13:20:31-05:00",
       "sent_at": "2026-12-04T08:30:43-05:00",
       "site": "S80",
-      "status": "pending",
+      "status": "expired",
       "threshold": 13.6,
       "upstream": 13.6
     },
     {
       "event": "closed",
       "historical_events": 11,
+      "resolved_at": "2026-12-05T13:20:31-05:00",
       "sent_at": "2026-12-04T08:50:41-05:00",
       "site": "G56",
-      "status": "pending",
+      "status": "expired",
       "threshold": 7.2,
       "upstream": 7.3
     },
@@ -6057,18 +6070,20 @@
     {
       "event": "closed",
       "historical_events": 14,
+      "resolved_at": "2026-12-05T13:20:31-05:00",
       "sent_at": "2026-12-04T10:50:43-05:00",
       "site": "S44",
-      "status": "pending",
+      "status": "expired",
       "threshold": 6.8,
       "upstream": 6.8
     },
     {
       "event": "closed",
       "historical_events": 11,
+      "resolved_at": "2026-12-05T13:20:31-05:00",
       "sent_at": "2026-12-04T12:50:41-05:00",
       "site": "G56",
-      "status": "pending",
+      "status": "expired",
       "threshold": 7.2,
       "upstream": 7.2
     },
@@ -6098,6 +6113,15 @@
       "status": "pending",
       "threshold": 8.3,
       "upstream": 8.3
+    },
+    {
+      "event": "closed",
+      "historical_events": 11,
+      "sent_at": "2026-12-05T13:20:31-05:00",
+      "site": "G56",
+      "status": "pending",
+      "threshold": 7.2,
+      "upstream": 7.3
     }
   ]
 }
