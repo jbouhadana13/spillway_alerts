@@ -4220,6 +4220,15 @@
       "site": "S37A",
       "timestamp": "2026-12-06T02:20:31-05:00",
       "upstream": 3.5
+    },
+    {
+      "downstream": 1.5,
+      "event": "opened",
+      "flow": 920.0,
+      "name": "Stuart Locks",
+      "site": "S80",
+      "timestamp": "2026-12-06T08:20:33-05:00",
+      "upstream": 13.6
     }
   ],
   "predictions": [
@@ -6166,9 +6175,11 @@
     {
       "event": "opened",
       "historical_events": 7,
+      "lead_minutes": 1130.0,
+      "resolved_at": "2026-12-06T08:20:33-05:00",
       "sent_at": "2026-12-05T13:30:31-05:00",
       "site": "S80",
-      "status": "pending",
+      "status": "correct",
       "threshold": 13.6,
       "upstream": 13.6
     },
