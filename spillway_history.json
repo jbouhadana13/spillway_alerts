@@ -4238,6 +4238,24 @@
       "site": "S37A",
       "timestamp": "2026-12-06T14:20:44-05:00",
       "upstream": 2.1
+    },
+    {
+      "downstream": 13.2,
+      "event": "closed",
+      "flow": 0.0,
+      "name": "Fort Pierce",
+      "site": "S99",
+      "timestamp": "2026-12-06T16:50:44-05:00",
+      "upstream": 17.9
+    },
+    {
+      "downstream": 1.7,
+      "event": "opened",
+      "flow": 1333.0,
+      "name": "Pompano Beach",
+      "site": "S37A",
+      "timestamp": "2026-12-06T16:50:44-05:00",
+      "upstream": 3.4
     }
   ],
   "predictions": [
@@ -6269,6 +6287,15 @@
       "status": "pending",
       "threshold": 7.2,
       "upstream": 7.2
+    },
+    {
+      "event": "closed",
+      "historical_events": 19,
+      "sent_at": "2026-12-06T16:50:44-05:00",
+      "site": "S155",
+      "status": "pending",
+      "threshold": 8.3,
+      "upstream": 8.3
     }
   ]
 }
