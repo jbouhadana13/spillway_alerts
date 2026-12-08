@@ -6410,9 +6410,10 @@
     {
       "event": "closed",
       "historical_events": 18,
+      "resolved_at": "2026-12-08T08:00:40-05:00",
       "sent_at": "2026-12-07T07:50:46-05:00",
       "site": "S46",
-      "status": "pending",
+      "status": "expired",
       "threshold": 14.4,
       "upstream": 14.5
     },
