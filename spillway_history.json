@@ -4400,6 +4400,15 @@
       "site": "S40",
       "timestamp": "2026-12-09T07:30:49-05:00",
       "upstream": 8.3
+    },
+    {
+      "downstream": 8.5,
+      "event": "closed",
+      "flow": 0.0,
+      "name": "Palm City",
+      "site": "S97",
+      "timestamp": "2026-12-09T12:20:42-05:00",
+      "upstream": 19.8
     }
   ],
   "predictions": [
@@ -6549,6 +6558,15 @@
       "status": "pending",
       "threshold": 7.2,
       "upstream": 7.3
+    },
+    {
+      "event": "closed",
+      "historical_events": 49,
+      "sent_at": "2026-12-09T12:20:43-05:00",
+      "site": "S40",
+      "status": "pending",
+      "threshold": 7.9,
+      "upstream": 8.0
     }
   ]
 }
