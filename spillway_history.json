@@ -6561,9 +6561,10 @@
     {
       "event": "closed",
       "historical_events": 14,
+      "resolved_at": "2026-12-09T21:50:41-05:00",
       "sent_at": "2026-12-08T21:50:41-05:00",
       "site": "S44",
-      "status": "pending",
+      "status": "expired",
       "threshold": 6.8,
       "upstream": 6.8
     },
