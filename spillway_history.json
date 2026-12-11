@@ -4499,6 +4499,15 @@
       "site": "S97",
       "timestamp": "2026-12-10T18:20:24-05:00",
       "upstream": 19.6
+    },
+    {
+      "downstream": 1.7,
+      "event": "opened",
+      "flow": 198.0,
+      "name": "Boynton Beach",
+      "site": "S41",
+      "timestamp": "2026-12-10T23:50:24-05:00",
+      "upstream": 8.3
     }
   ],
   "predictions": [
@@ -6716,9 +6725,11 @@
     {
       "event": "opened",
       "historical_events": 5,
+      "lead_minutes": 540.0,
+      "resolved_at": "2026-12-10T23:50:24-05:00",
       "sent_at": "2026-12-10T14:50:24-05:00",
       "site": "S41",
-      "status": "pending",
+      "status": "correct",
       "threshold": 8.3,
       "upstream": 8.3
     },
