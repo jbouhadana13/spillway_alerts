@@ -6763,9 +6763,10 @@
     {
       "event": "closed",
       "historical_events": 11,
+      "resolved_at": "2026-12-11T14:30:24-05:00",
       "sent_at": "2026-12-10T14:20:25-05:00",
       "site": "G56",
-      "status": "pending",
+      "status": "expired",
       "threshold": 7.2,
       "upstream": 7.3
     },
