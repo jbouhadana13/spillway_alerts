@@ -4508,6 +4508,15 @@
       "site": "S41",
       "timestamp": "2026-12-10T23:50:24-05:00",
       "upstream": 8.3
+    },
+    {
+      "downstream": 8.5,
+      "event": "closed",
+      "flow": 0.0,
+      "name": "Palm City",
+      "site": "S97",
+      "timestamp": "2026-12-11T02:50:25-05:00",
+      "upstream": 19.5
     }
   ],
   "predictions": [
