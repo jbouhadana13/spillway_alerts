@@ -4607,6 +4607,15 @@
       "site": "S97",
       "timestamp": "2026-12-12T09:20:29-05:00",
       "upstream": 19.7
+    },
+    {
+      "downstream": 1.7,
+      "event": "closed",
+      "flow": 0.0,
+      "name": "Boynton Beach",
+      "site": "S41",
+      "timestamp": "2026-12-12T13:50:23-05:00",
+      "upstream": 8.2
     }
   ],
   "predictions": [
