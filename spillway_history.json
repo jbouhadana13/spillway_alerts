@@ -4733,6 +4733,15 @@
       "site": "S155",
       "timestamp": "2026-12-14T14:21:02-05:00",
       "upstream": 8.4
+    },
+    {
+      "downstream": 1.0,
+      "event": "closed",
+      "flow": 0.0,
+      "name": "Boynton Beach",
+      "site": "S41",
+      "timestamp": "2026-12-14T16:21:03-05:00",
+      "upstream": 8.0
     }
   ],
   "predictions": [
