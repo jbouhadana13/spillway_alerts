@@ -4715,6 +4715,15 @@
       "site": "S40",
       "timestamp": "2026-12-14T01:21:03-05:00",
       "upstream": 7.9
+    },
+    {
+      "downstream": 1.5,
+      "event": "closed",
+      "flow": 0.0,
+      "name": "Lake Worth",
+      "site": "S155",
+      "timestamp": "2026-12-14T09:51:04-05:00",
+      "upstream": 7.9
     }
   ],
   "predictions": [
@@ -7010,9 +7019,11 @@
     {
       "event": "closed",
       "historical_events": 19,
+      "lead_minutes": 1320.7,
+      "resolved_at": "2026-12-14T09:51:04-05:00",
       "sent_at": "2026-12-13T11:50:23-05:00",
       "site": "S155",
-      "status": "pending",
+      "status": "correct",
       "threshold": 8.3,
       "upstream": 8.3
     },
