@@ -4688,6 +4688,15 @@
       "site": "S37A",
       "timestamp": "2026-12-13T19:21:03-05:00",
       "upstream": 2.1
+    },
+    {
+      "downstream": 8.1,
+      "event": "opened",
+      "flow": 82.0,
+      "name": "Palm City",
+      "site": "S97",
+      "timestamp": "2026-12-13T21:21:02-05:00",
+      "upstream": 19.7
     }
   ],
   "predictions": [
