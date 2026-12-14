@@ -4742,6 +4742,15 @@
       "site": "S41",
       "timestamp": "2026-12-14T16:21:03-05:00",
       "upstream": 8.0
+    },
+    {
+      "downstream": 0.6,
+      "event": "opened",
+      "flow": 620.0,
+      "name": "Boynton Beach",
+      "site": "S41",
+      "timestamp": "2026-12-14T17:21:04-05:00",
+      "upstream": 8.1
     }
   ],
   "predictions": [
