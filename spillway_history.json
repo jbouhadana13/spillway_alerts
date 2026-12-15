@@ -4787,6 +4787,15 @@
       "site": "S37A",
       "timestamp": "2026-12-14T20:21:02-05:00",
       "upstream": 3.5
+    },
+    {
+      "downstream": 4.3,
+      "event": "closed",
+      "flow": 0.0,
+      "name": "Jupiter",
+      "site": "S46",
+      "timestamp": "2026-12-14T20:51:02-05:00",
+      "upstream": 12.5
     }
   ],
   "predictions": [
