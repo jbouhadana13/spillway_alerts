@@ -4814,6 +4814,15 @@
       "site": "S97",
       "timestamp": "2026-12-15T01:21:02-05:00",
       "upstream": 19.5
+    },
+    {
+      "downstream": 1.3,
+      "event": "opened",
+      "flow": 161.0,
+      "name": "Delray Beach",
+      "site": "S40",
+      "timestamp": "2026-12-15T03:51:04-05:00",
+      "upstream": 7.8
     }
   ],
   "predictions": [
