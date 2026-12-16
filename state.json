@@ -43,7 +43,7 @@
     "s46_major_flow_sent": true
   },
   "S49": {
-    "baseline": 497.0,
+    "baseline": 660.0,
     "close_warning_sent": false,
     "is_open": true,
     "open_warning_sent": false
@@ -55,13 +55,13 @@
     "open_warning_sent": false
   },
   "S97": {
-    "baseline": 418.0,
+    "baseline": 633.0,
     "close_warning_sent": false,
     "is_open": true,
     "open_warning_sent": false
   },
   "S99": {
-    "baseline": 886.0,
+    "baseline": 1001.0,
     "close_warning_sent": false,
     "is_open": true,
     "open_warning_sent": false
