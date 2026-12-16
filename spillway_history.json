@@ -4913,6 +4913,15 @@
       "site": "G56",
       "timestamp": "2026-12-16T09:51:04-05:00",
       "upstream": 6.2
+    },
+    {
+      "downstream": 2.2,
+      "event": "opened",
+      "flow": 1038.0,
+      "name": "Boca Raton",
+      "site": "G56",
+      "timestamp": "2026-12-16T12:21:12-05:00",
+      "upstream": 7.0
     }
   ],
   "predictions": [
