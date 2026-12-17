@@ -4940,6 +4940,15 @@
       "site": "S37A",
       "timestamp": "2026-12-16T22:51:04-05:00",
       "upstream": 3.4
+    },
+    {
+      "downstream": 0.9,
+      "event": "closed",
+      "flow": 0.0,
+      "name": "Delray Beach",
+      "site": "S40",
+      "timestamp": "2026-12-17T00:21:10-05:00",
+      "upstream": 7.4
     }
   ],
   "predictions": [
