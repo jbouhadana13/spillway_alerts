@@ -7278,9 +7278,10 @@
     {
       "event": "closed",
       "historical_events": 14,
+      "resolved_at": "2026-12-16T21:51:03-05:00",
       "sent_at": "2026-12-15T21:51:02-05:00",
       "site": "S44",
-      "status": "pending",
+      "status": "expired",
       "threshold": 6.8,
       "upstream": 6.8
     }
