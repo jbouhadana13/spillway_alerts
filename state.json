@@ -36,14 +36,14 @@
     "open_warning_sent": false
   },
   "S46": {
-    "baseline": 972.0,
+    "baseline": 1080.0,
     "close_warning_sent": false,
     "is_open": true,
     "open_warning_sent": false,
     "s46_major_flow_sent": true
   },
   "S49": {
-    "baseline": 807.0,
+    "baseline": 951.0,
     "close_warning_sent": false,
     "is_open": true,
     "open_warning_sent": false
