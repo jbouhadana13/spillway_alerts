@@ -7375,6 +7375,15 @@
       "status": "pending",
       "threshold": 6.8,
       "upstream": 6.8
+    },
+    {
+      "event": "closed",
+      "historical_events": 14,
+      "sent_at": "2026-12-18T13:21:07-05:00",
+      "site": "S44",
+      "status": "pending",
+      "threshold": 6.8,
+      "upstream": 6.8
     }
   ]
 }
