@@ -5030,6 +5030,15 @@
       "site": "G56",
       "timestamp": "2026-12-19T08:51:06-05:00",
       "upstream": 6.1
+    },
+    {
+      "downstream": 2.0,
+      "event": "opened",
+      "flow": 279.0,
+      "name": "Boca Raton",
+      "site": "G56",
+      "timestamp": "2026-12-19T18:21:08-05:00",
+      "upstream": 8.0
     }
   ],
   "predictions": [
@@ -7456,9 +7465,11 @@
     {
       "event": "opened",
       "historical_events": 12,
+      "lead_minutes": 60.0,
+      "resolved_at": "2026-12-19T18:21:08-05:00",
       "sent_at": "2026-12-19T17:21:09-05:00",
       "site": "G56",
-      "status": "pending",
+      "status": "correct",
       "threshold": 8.2,
       "upstream": 8.1
     }

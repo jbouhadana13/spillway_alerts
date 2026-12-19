@@ -1,9 +1,9 @@
 {
   "G56": {
-    "baseline": 0.0,
+    "baseline": 279.0,
     "close_warning_sent": false,
-    "is_open": false,
-    "open_warning_sent": true
+    "is_open": true,
+    "open_warning_sent": false
   },
   "S155": {
     "baseline": 1218.0,
@@ -24,13 +24,13 @@
     "open_warning_sent": true
   },
   "S41": {
-    "baseline": 546.0,
+    "baseline": 365.0,
     "close_warning_sent": false,
     "is_open": true,
     "open_warning_sent": false
   },
   "S44": {
-    "baseline": 629.0,
+    "baseline": 526.0,
     "close_warning_sent": false,
     "is_open": true,
     "open_warning_sent": false
