@@ -5012,6 +5012,24 @@
       "site": "S40",
       "timestamp": "2026-12-19T08:21:09-05:00",
       "upstream": 7.8
+    },
+    {
+      "downstream": 1.1,
+      "event": "closed",
+      "flow": 0.0,
+      "name": "Delray Beach",
+      "site": "S40",
+      "timestamp": "2026-12-19T08:51:05-05:00",
+      "upstream": 7.9
+    },
+    {
+      "downstream": 1.3,
+      "event": "closed",
+      "flow": 0.0,
+      "name": "Boca Raton",
+      "site": "G56",
+      "timestamp": "2026-12-19T08:51:06-05:00",
+      "upstream": 6.1
     }
   ],
   "predictions": [
