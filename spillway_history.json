@@ -7443,6 +7443,15 @@
       "status": "expired",
       "threshold": 6.8,
       "upstream": 6.8
+    },
+    {
+      "event": "opened",
+      "historical_events": 56,
+      "sent_at": "2026-12-19T16:21:05-05:00",
+      "site": "S40",
+      "status": "pending",
+      "threshold": 8.3,
+      "upstream": 8.3
     }
   ]
 }
