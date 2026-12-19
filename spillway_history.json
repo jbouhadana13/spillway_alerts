@@ -5003,6 +5003,15 @@
       "site": "S40",
       "timestamp": "2026-12-19T04:21:04-05:00",
       "upstream": 7.4
+    },
+    {
+      "downstream": 1.3,
+      "event": "opened",
+      "flow": 165.0,
+      "name": "Delray Beach",
+      "site": "S40",
+      "timestamp": "2026-12-19T08:21:09-05:00",
+      "upstream": 7.8
     }
   ],
   "predictions": [
