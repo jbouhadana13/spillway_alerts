@@ -6,7 +6,7 @@
     "open_warning_sent": false
   },
   "S155": {
-    "baseline": 1423.0,
+    "baseline": 1608.0,
     "close_warning_sent": true,
     "is_open": true,
     "open_warning_sent": false
@@ -18,9 +18,9 @@
     "open_warning_sent": false
   },
   "S40": {
-    "baseline": 0.0,
+    "baseline": 611.0,
     "close_warning_sent": false,
-    "is_open": false,
+    "is_open": true,
     "open_warning_sent": false
   },
   "S41": {
