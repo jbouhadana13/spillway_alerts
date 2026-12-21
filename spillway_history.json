@@ -7551,6 +7551,15 @@
       "status": "correct",
       "threshold": 7.9,
       "upstream": 8.0
+    },
+    {
+      "event": "opened",
+      "historical_events": 14,
+      "sent_at": "2026-12-20T20:21:27-05:00",
+      "site": "S44",
+      "status": "pending",
+      "threshold": 7.3,
+      "upstream": 7.2
     }
   ]
 }
