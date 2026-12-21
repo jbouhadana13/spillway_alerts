@@ -21,11 +21,11 @@
     "baseline": 0.0,
     "close_warning_sent": false,
     "is_open": false,
-    "open_warning_sent": false
+    "open_warning_sent": true
   },
   "S41": {
-    "baseline": 644.0,
-    "close_warning_sent": true,
+    "baseline": 825.0,
+    "close_warning_sent": false,
     "is_open": true,
     "open_warning_sent": false
   },
