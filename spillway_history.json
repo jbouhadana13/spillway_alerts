@@ -5066,6 +5066,15 @@
       "site": "S44",
       "timestamp": "2026-12-20T17:21:07-05:00",
       "upstream": 6.6
+    },
+    {
+      "downstream": 7.3,
+      "event": "opened",
+      "flow": 258.0,
+      "name": "N. Palm Beach",
+      "site": "S44",
+      "timestamp": "2026-12-20T20:51:05-05:00",
+      "upstream": 7.3
     }
   ],
   "predictions": [
@@ -7555,11 +7564,22 @@
     {
       "event": "opened",
       "historical_events": 14,
+      "lead_minutes": 29.6,
+      "resolved_at": "2026-12-20T20:51:05-05:00",
       "sent_at": "2026-12-20T20:21:27-05:00",
       "site": "S44",
-      "status": "pending",
+      "status": "correct",
       "threshold": 7.3,
       "upstream": 7.2
+    },
+    {
+      "event": "closed",
+      "historical_events": 13,
+      "sent_at": "2026-12-20T20:51:06-05:00",
+      "site": "G56",
+      "status": "pending",
+      "threshold": 7.2,
+      "upstream": 7.3
     }
   ]
 }
