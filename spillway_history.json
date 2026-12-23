@@ -7723,9 +7723,10 @@
     {
       "event": "closed",
       "historical_events": 20,
+      "resolved_at": "2026-12-23T06:30:13-05:00",
       "sent_at": "2026-12-22T06:20:14-05:00",
       "site": "S155",
-      "status": "pending",
+      "status": "expired",
       "threshold": 8.3,
       "upstream": 8.3
     },
