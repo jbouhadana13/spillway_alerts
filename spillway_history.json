@@ -7815,6 +7815,15 @@
       "status": "correct",
       "threshold": 7.9,
       "upstream": 8.0
+    },
+    {
+      "event": "closed",
+      "historical_events": 13,
+      "sent_at": "2026-12-23T14:21:11-05:00",
+      "site": "G56",
+      "status": "pending",
+      "threshold": 7.2,
+      "upstream": 7.2
     }
   ]
 }
