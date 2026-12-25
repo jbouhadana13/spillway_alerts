@@ -8049,9 +8049,10 @@
     {
       "event": "closed",
       "historical_events": 20,
+      "resolved_at": "2026-12-25T16:21:03-05:00",
       "sent_at": "2026-12-24T16:21:03-05:00",
       "site": "S155",
-      "status": "pending",
+      "status": "expired",
       "threshold": 8.3,
       "upstream": 8.3
     },
@@ -8105,6 +8106,15 @@
       "status": "correct",
       "threshold": 7.9,
       "upstream": 7.9
+    },
+    {
+      "event": "closed",
+      "historical_events": 15,
+      "sent_at": "2026-12-25T16:21:03-05:00",
+      "site": "S44",
+      "status": "pending",
+      "threshold": 6.8,
+      "upstream": 6.8
     }
   ]
 }
