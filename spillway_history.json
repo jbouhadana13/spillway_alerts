@@ -8079,9 +8079,10 @@
     {
       "event": "closed",
       "historical_events": 9,
+      "resolved_at": "2026-12-25T21:51:05-05:00",
       "sent_at": "2026-12-24T21:51:03-05:00",
       "site": "S41",
-      "status": "pending",
+      "status": "expired",
       "threshold": 7.8,
       "upstream": 7.8
     },
