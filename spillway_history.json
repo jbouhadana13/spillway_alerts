@@ -8217,6 +8217,15 @@
       "status": "pending",
       "threshold": 8.3,
       "upstream": 8.3
+    },
+    {
+      "event": "closed",
+      "historical_events": 20,
+      "sent_at": "2026-12-26T22:51:02-05:00",
+      "site": "S155",
+      "status": "pending",
+      "threshold": 8.3,
+      "upstream": 8.3
     }
   ]
 }
