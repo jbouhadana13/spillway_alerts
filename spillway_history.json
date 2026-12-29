@@ -5426,6 +5426,15 @@
       "site": "S37A",
       "timestamp": "2026-12-28T17:51:07-05:00",
       "upstream": 2.1
+    },
+    {
+      "downstream": 4.3,
+      "event": "opened",
+      "flow": 3.0,
+      "name": "Jupiter",
+      "site": "S46",
+      "timestamp": "2026-12-28T19:20:45-05:00",
+      "upstream": 14.8
     }
   ],
   "predictions": [
@@ -8327,9 +8336,10 @@
     {
       "event": "closed",
       "historical_events": 13,
+      "resolved_at": "2026-12-28T19:20:45-05:00",
       "sent_at": "2026-12-27T19:20:15-05:00",
       "site": "G56",
-      "status": "pending",
+      "status": "expired",
       "threshold": 7.2,
       "upstream": 7.3
     },
@@ -8399,9 +8409,11 @@
     {
       "event": "opened",
       "historical_events": 20,
+      "lead_minutes": 60.0,
+      "resolved_at": "2026-12-28T19:20:45-05:00",
       "sent_at": "2026-12-28T18:20:46-05:00",
       "site": "S46",
-      "status": "pending",
+      "status": "correct",
       "threshold": 14.7,
       "upstream": 14.6
     }
