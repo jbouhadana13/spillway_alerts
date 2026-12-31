@@ -8550,6 +8550,15 @@
       "status": "pending",
       "threshold": 7.8,
       "upstream": 7.8
+    },
+    {
+      "event": "opened",
+      "historical_events": 61,
+      "sent_at": "2026-12-30T20:21:05-05:00",
+      "site": "S40",
+      "status": "pending",
+      "threshold": 8.3,
+      "upstream": 8.3
     }
   ]
 }
