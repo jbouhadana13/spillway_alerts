@@ -5543,6 +5543,15 @@
       "site": "S37A",
       "timestamp": "2026-12-30T19:51:03-05:00",
       "upstream": 2.1
+    },
+    {
+      "downstream": 0.3,
+      "event": "opened",
+      "flow": 175.0,
+      "name": "Delray Beach",
+      "site": "S40",
+      "timestamp": "2026-12-31T08:51:00-05:00",
+      "upstream": 8.3
     }
   ],
   "predictions": [
@@ -8555,9 +8564,11 @@
     {
       "event": "opened",
       "historical_events": 61,
+      "lead_minutes": 749.9,
+      "resolved_at": "2026-12-31T08:51:00-05:00",
       "sent_at": "2026-12-30T20:21:05-05:00",
       "site": "S40",
-      "status": "pending",
+      "status": "correct",
       "threshold": 8.3,
       "upstream": 8.3
     },
