@@ -8673,6 +8673,15 @@
       "status": "pending",
       "threshold": 7.2,
       "upstream": 7.3
+    },
+    {
+      "event": "closed",
+      "historical_events": 13,
+      "sent_at": "2027-01-01T04:50:57-05:00",
+      "site": "G56",
+      "status": "pending",
+      "threshold": 7.2,
+      "upstream": 7.2
     }
   ]
 }
