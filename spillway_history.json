@@ -5642,6 +5642,15 @@
       "site": "S37A",
       "timestamp": "2027-01-01T15:21:01-05:00",
       "upstream": 4.2
+    },
+    {
+      "downstream": 1.4,
+      "event": "closed",
+      "flow": 0.0,
+      "name": "Pompano Beach",
+      "site": "S37A",
+      "timestamp": "2027-01-01T18:20:59-05:00",
+      "upstream": 3.1
     }
   ],
   "predictions": [
@@ -8686,9 +8695,10 @@
     {
       "event": "closed",
       "historical_events": 13,
+      "resolved_at": "2027-01-01T18:20:59-05:00",
       "sent_at": "2026-12-31T18:20:58-05:00",
       "site": "G56",
-      "status": "pending",
+      "status": "expired",
       "threshold": 7.2,
       "upstream": 7.3
     },
