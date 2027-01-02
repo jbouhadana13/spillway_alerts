@@ -8743,9 +8743,10 @@
     {
       "event": "closed",
       "historical_events": 13,
+      "resolved_at": "2027-01-02T04:51:00-05:00",
       "sent_at": "2027-01-01T04:50:57-05:00",
       "site": "G56",
-      "status": "pending",
+      "status": "expired",
       "threshold": 7.2,
       "upstream": 7.2
     },
