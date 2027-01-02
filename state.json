@@ -30,8 +30,8 @@
     "open_warning_sent": false
   },
   "S44": {
-    "baseline": 361.0,
-    "close_warning_sent": false,
+    "baseline": 229.0,
+    "close_warning_sent": true,
     "is_open": true,
     "open_warning_sent": false
   },
